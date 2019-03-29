@@ -1,1 +1,1 @@
-Welcome to the gnu-make wiki!
+This Wiki gives some background information on the patches.
