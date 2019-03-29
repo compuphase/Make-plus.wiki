@@ -1,4 +1,3 @@
-# Rationale for the .path directive
 GNU Make is designed to work in a single directory, where source files, object & intermediate files, and target files all sit in the same directory. It’s a mess. There are long articles and book chapters devoted to the topic of separating the outputs from the inputs. In most solutions, the intermediate files are still mixed with the output files. And they have various other drawbacks, such as either requiring you to put the makefile in the output directory and run Make from there, or a rather elaborate makefile that gets more complex still if you also want automatic dependency generation.
 
 The `.path` directive gives a simple solution to keep source files, intermediate files and target files in separate directories, while the makefile stays where it belongs (the makefile is a _source_ file). Plus: it works well with `makedepend` as a dependency scanner.
