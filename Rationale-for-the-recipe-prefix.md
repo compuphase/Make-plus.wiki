@@ -2,7 +2,7 @@ Every book  on GNU Make that I have read so far, is quick to point out that inde
 
 There never was a good reason for the TAB-indent rule. [Wikipedia](https://en.wikipedia.org/wiki/Make_(software)) has this quote by Stuart Feldman (the developer of the original Make)
 >Why the tab in column 1? Yacc was new, Lex was brand new. I hadn't tried either, so I figured this would be a good excuse to learn. After getting myself snarled up with my first stab at Lex, I just did something simple with the pattern newline-tab. It worked, it stayed. And then a few weeks later I had a user population of about a dozen, most of them friends, and I didn't want to screw up my embedded base. The rest, sadly, is history.
->Stuart Feldman in "The Art of Unix Programming", Eric S. Raymond, 2003.
+><br/>Stuart Feldman in "The Art of Unix Programming", Eric S. Raymond, 2003.
 
 Yet, there was never a good reason to *not* fix this. Allowing indentation by spaces as well as by a TAB keeps backward compatibility and solves one of the most frequent gripes about Make.
 
