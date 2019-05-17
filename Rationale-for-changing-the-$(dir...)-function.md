@@ -19,4 +19,4 @@ There are a few ways to avoid this inconsistency. All have their drawbacks. I ch
 ```
 application devices\cortex\ m0
 ```
-The advantage of this method is that it makes `$(dir...)` compatible with `$(@D)`. The drawback is that `$(dir...)` is not backward compatible with the official GNU Make.
+The advantage of this method is that it makes the result of `$(dir...)` consistent with that of `$(abspath...)`, `$(realpath...)` and `$(@D)`. The drawback is that `$(dir...)` is not backward compatible with the official GNU Make.
