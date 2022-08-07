@@ -6,7 +6,7 @@ There never was a good reason for the TAB-indent rule. [Wikipedia](https://en.wi
 
 Yet, there was never a good reason to *not* fix this. Allowing indentation by spaces as well as by a TAB keeps backward compatibility and solves one of the most frequent gripes about Make.
 
-As to the reason for four spaces (or more), that is arbitrary. Opus Make is happy with only a single space, but an unequivocal indent is more in the spirit of Make.
+As to the reason for four spaces (or more), that is arbitrary. Opus Make is happy with only a single space, but an unequivocal indent is more in the spirit of Make. The macro `.RECIPEINDENT` allows you to set the minimum indent, if you prefer a different indentation level. You can add this macro in the [configuration file](https://github.com/compuphase/Make-plus/wiki/Rationale-for-a-configuration-file) to make it a new global default, or add it on top a a makefile.
 
 ## Notes
 * If you must run a program called "define" or "endef" in a canned recipe, you will need to wrap that program in a variable (a `define` or `endef` keyword is no longer handled differently when it is prefixed by a TAB instead of by white-space).
